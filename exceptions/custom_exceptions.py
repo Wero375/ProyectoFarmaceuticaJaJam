@@ -1,0 +1,2 @@
+class LoteInvalidoError(Exception):
+    pass
